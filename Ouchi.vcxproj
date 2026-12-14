@@ -151,6 +151,7 @@
     <ClCompile Include="tests\ui\theme_save_failure.cpp" />
     <ClCompile Include="tests\ui\theme_system.cpp" />
     <ClCompile Include="tests\ui\unassigned_card.cpp" />
+    <ClCompile Include="tests\ui\wide_alignment.cpp" />
     <ClCompile Include="tests\ui\wide_layout.cpp" />
     <ClCompile Include="tests\ui\window_icon.cpp" />
   </ItemGroup>

@@ -252,6 +252,9 @@
     <ClCompile Include="tests\ui\unassigned_card.cpp">
       <Filter>tests\ui</Filter>
     </ClCompile>
+    <ClCompile Include="tests\ui\wide_alignment.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
     <ClCompile Include="tests\ui\wide_layout.cpp">
       <Filter>tests\ui</Filter>
     </ClCompile>
