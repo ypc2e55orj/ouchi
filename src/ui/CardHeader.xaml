@@ -1,0 +1,42 @@
+<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" ColumnSpacing="12">
+    <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="40"/>
+        <ColumnDefinition Width="*"/>
+        <ColumnDefinition Width="Auto"/>
+    </Grid.ColumnDefinitions>
+
+    <Border Name="Aircon" Width="40" Height="40" CornerRadius="13"
+            Background="{StaticResource OuchiBlueFill}" Visibility="Collapsed">
+        <Path Stroke="{StaticResource OuchiBlue}" StrokeThickness="1.8" StrokeLineJoin="Round"
+              StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+              HorizontalAlignment="Center" VerticalAlignment="Center"
+              Data="M3 2 H21 Q23 2 23 4 V12 Q23 14 21 14 H3 Q1 14 1 12 V4 Q1 2 3 2 M2 10 H22 M17 6 H19 M7 17 L5 21 M12 17 V22 M17 17 L19 21"/>
+    </Border>
+
+    <Border Name="Lamp" Width="40" Height="40" CornerRadius="13"
+            Background="{StaticResource OuchiGoldFill}" Visibility="Collapsed">
+        <Path Stroke="{StaticResource OuchiGold}" StrokeThickness="1.8" StrokeLineJoin="Round"
+              StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+              HorizontalAlignment="Center" VerticalAlignment="Center"
+              Data="M8 17 C8 13 4 13 4 8 A8 8 0 0 1 20 8 C20 13 16 13 16 17 Z M9 20 H15 M11 23 H13 M12 17 V10 M9 8 L12 11 L15 8"/>
+    </Border>
+
+    <Border Name="Television" Width="40" Height="40" CornerRadius="13"
+            Background="{StaticResource OuchiPurpleFill}" Visibility="Collapsed">
+        <Path Stroke="{StaticResource OuchiPurple}" StrokeThickness="1.8" StrokeLineJoin="Round"
+              StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+              HorizontalAlignment="Center" VerticalAlignment="Center"
+              Data="M3 3 H21 Q23 3 23 5 V15 Q23 17 21 17 H3 Q1 17 1 15 V5 Q1 3 3 3 M12 17 V21 M7 21 H17"/>
+    </Border>
+
+    <Border Name="Remote" Width="40" Height="40" CornerRadius="13"
+            Background="{StaticResource OuchiConnectedFill}" Visibility="Collapsed">
+        <Path Stroke="{StaticResource OuchiConnected}" StrokeThickness="1.8" StrokeLineJoin="Round"
+              StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+              HorizontalAlignment="Center" VerticalAlignment="Center"
+              Data="M7 1 H17 Q19 1 19 4 V20 Q19 23 17 23 H7 Q5 23 5 20 V4 Q5 1 7 1 M9 6 H15 M9 11 H11 M13 11 H15 M9 16 H11 M13 16 H15"/>
+    </Border>
+
+    <TextBlock Grid.Column="1" Name="ApplianceName" FontSize="18" FontWeight="SemiBold"
+               VerticalAlignment="Center" Foreground="{StaticResource OuchiText}" TextTrimming="CharacterEllipsis"/>
+</Grid>

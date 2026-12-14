@@ -1,0 +1,10 @@
+#include "resources.h"
+
+IDI_OUCHI       ICON   "assets\\Ouchi.ico"
+IDR_DASHBOARD   RCDATA "src\\ui\\Dashboard.xaml"
+IDR_ROOM        RCDATA "assets\\Room.xaml"
+IDR_CLIMATE     RCDATA "src\\ui\\Climate.xaml"
+IDR_CONNECTION  RCDATA "src\\ui\\Connection.xaml"
+IDR_APP_ICON    RCDATA "assets\\AppIcon.xaml"
+IDR_CARD_HEADER RCDATA "src\\ui\\CardHeader.xaml"
+IDR_BUTTON      RCDATA "src\\ui\\Button.xaml"

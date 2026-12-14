@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{D9248B73-89C0-42B2-9CB0-7440B3B03B30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\app">
+      <UniqueIdentifier>{D9248B73-89C0-42B2-9CB0-7440B3B03B31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\remo">
+      <UniqueIdentifier>{D9248B73-89C0-42B2-9CB0-7440B3B03B32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\ui">
+      <UniqueIdentifier>{D9248B73-89C0-42B2-9CB0-7440B3B03B33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="assets">
+      <UniqueIdentifier>{D9248B73-89C0-42B2-9CB0-7440B3B03B34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tests">
+      <UniqueIdentifier>{D9248B73-89C0-42B2-9CB0-7440B3B03B35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tests\remo">
+      <UniqueIdentifier>{D9248B73-89C0-42B2-9CB0-7440B3B03B40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tests\support">
+      <UniqueIdentifier>{D9248B73-89C0-42B2-9CB0-7440B3B03B41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tests\ui">
+      <UniqueIdentifier>{D9248B73-89C0-42B2-9CB0-7440B3B03B42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tools">
+      <UniqueIdentifier>{D9248B73-89C0-42B2-9CB0-7440B3B03B36}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\app\main.cpp">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\credentials.cpp">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClInclude Include="src\app\credentials.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClCompile Include="src\app\window_theme.cpp">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClInclude Include="src\app\window_theme.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\xaml_app.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\resources.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ResourceCompile Include="src\app\resources.rc">
+      <Filter>src\app</Filter>
+    </ResourceCompile>
+    <ClInclude Include="src\remo\api.h">
+      <Filter>src\remo</Filter>
+    </ClInclude>
+    <ClCompile Include="src\remo\requests.cpp">
+      <Filter>src\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="src\remo\http.cpp">
+      <Filter>src\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="src\remo\json.cpp">
+      <Filter>src\remo</Filter>
+    </ClCompile>
+    <ClInclude Include="src\ui\dashboard.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClCompile Include="src\ui\dashboard.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\theme.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\connection.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\communication.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\appliances.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\climate.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\controls.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClInclude Include="src\ui\controls.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <None Include="src\ui\Button.xaml">
+      <Filter>src\ui</Filter>
+    </None>
+    <None Include="src\ui\Dashboard.xaml">
+      <Filter>src\ui</Filter>
+    </None>
+    <None Include="src\ui\Connection.xaml">
+      <Filter>src\ui</Filter>
+    </None>
+    <None Include="src\ui\Climate.xaml">
+      <Filter>src\ui</Filter>
+    </None>
+    <None Include="src\ui\CardHeader.xaml">
+      <Filter>src\ui</Filter>
+    </None>
+    <None Include="assets\AppIcon.xaml">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="assets\Room.xaml">
+      <Filter>assets</Filter>
+    </None>
+    <Image Include="assets\Ouchi.ico">
+      <Filter>assets</Filter>
+    </Image>
+    <ClCompile Include="tests\remo\aircon_dry.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\aircon_invalid_mode.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\aircon_invalid_temperature.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\aircon_modes.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\aircon_start.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\aircon_stop.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\aircon_warm.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\empty_home.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\invalid_device_list.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\learned_signal.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\light_button.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\missing_readings.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\sensor_zero.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\token_empty.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\token_line_break.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\token_valid.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\tv_power.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\remo\unassigned_appliance.cpp">
+      <Filter>tests\remo</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\support\dashboard_test.cpp">
+      <Filter>tests\support</Filter>
+    </ClCompile>
+    <ClInclude Include="tests\support\dashboard_test.h">
+      <Filter>tests\support</Filter>
+    </ClInclude>
+    <ClCompile Include="tests\support\sample_home.cpp">
+      <Filter>tests\support</Filter>
+    </ClCompile>
+    <ClInclude Include="tests\support\sample_home.h">
+      <Filter>tests\support</Filter>
+    </ClInclude>
+    <ClCompile Include="tests\test_main.cpp">
+      <Filter>tests</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\climate_heading.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\connection_form.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\dry_temperature.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\empty_dashboard.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\header_icon.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\heating_temperature.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\hidden_cards.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\mode_hover.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\narrow_layout.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\offline_device.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\progress_bar.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\selected_device.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\theme_cards.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\theme_input.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\theme_layout.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\theme_override.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\theme_restore.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\theme_save.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\theme_save_failure.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\theme_system.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\unassigned_card.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\wide_layout.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\ui\window_icon.cpp">
+      <Filter>tests\ui</Filter>
+    </ClCompile>
+    <None Include="Tools\BuildIcon.ps1">
+      <Filter>Tools</Filter>
+    </None>
+    <None Include="Tools\build.ps1">
+      <Filter>Tools</Filter>
+    </None>
+  </ItemGroup>
+</Project>

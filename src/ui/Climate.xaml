@@ -1,0 +1,83 @@
+<StackPanel xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Spacing="14">
+    <Grid Name="Heading"/>
+
+    <Grid Height="136">
+        <Grid Name="Gauge" Width="210" Height="136" IsHitTestVisible="False">
+            <Path Data="M18 125 A91 91 0 1 1 192 125" Stroke="{StaticResource OuchiMuted}" StrokeThickness="10"
+                  StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+            <Canvas Name="TemperatureIndicator">
+                <Path StrokeThickness="10" StrokeStartLineCap="Round" StrokeEndLineCap="Round">
+                    <Path.Data>
+                        <PathGeometry>
+                            <PathFigure StartPoint="18,125">
+                                <ArcSegment x:Name="TemperatureArc" Size="91,91" SweepDirection="Clockwise"/>
+                            </PathFigure>
+                        </PathGeometry>
+                    </Path.Data>
+                    <Path.Stroke>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                            <GradientStop x:Name="StartColor" Color="#7EB9BF" Offset="0"/>
+                            <GradientStop x:Name="EndColor" Color="#508F91" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Path.Stroke>
+                </Path>
+                <Ellipse Name="TemperatureMarker" Width="18" Height="18" Fill="{StaticResource OuchiSurface}"
+                         Stroke="#508F91" StrokeThickness="4"/>
+            </Canvas>
+        </Grid>
+
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,29,0,0" Spacing="1">
+            <TextBlock Text="設定温度" FontSize="12" Foreground="{StaticResource OuchiSecondary}"
+                       HorizontalAlignment="Center"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <TextBlock Name="Value" FontWeight="SemiBold" FontSize="48"
+                           Foreground="{StaticResource OuchiText}" MaxWidth="132"
+                           TextTrimming="CharacterEllipsis"/>
+                <TextBlock Name="Unit" FontWeight="SemiBold" FontSize="20"
+                           Foreground="{StaticResource OuchiSecondary}" Margin="3,12,0,0"/>
+            </StackPanel>
+        </StackPanel>
+
+        <Button Name="Minus" Template="{StaticResource OuchiButtonTemplate}"
+                Background="{StaticResource OuchiAccentFill}" Foreground="{StaticResource OuchiAccent}"
+                Width="46" Height="46" CornerRadius="23" Padding="0" AutomationProperties.Name="設定温度を下げる"
+                HorizontalAlignment="Left" VerticalAlignment="Center" BorderThickness="0">
+            <FontIcon Glyph="&#xE738;" FontSize="19"/>
+        </Button>
+        <Button Name="Plus" Template="{StaticResource OuchiButtonTemplate}"
+                Background="{StaticResource OuchiAccentFill}" Foreground="{StaticResource OuchiAccent}"
+                Width="46" Height="46" CornerRadius="23" Padding="0" AutomationProperties.Name="設定温度を上げる"
+                HorizontalAlignment="Right" VerticalAlignment="Center" BorderThickness="0">
+            <FontIcon Glyph="&#xE710;" FontSize="19"/>
+        </Button>
+    </Grid>
+
+    <Grid Name="Modes" ColumnSpacing="6" RowSpacing="6"/>
+    <Grid Name="Options" ColumnSpacing="10"/>
+
+    <Grid ColumnSpacing="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+        <Button Name="Apply" Template="{StaticResource OuchiButtonTemplate}"
+                HorizontalAlignment="Stretch" Height="44" Background="#356F68" Foreground="#FFFFFF"
+                CornerRadius="11" FontWeight="SemiBold" BorderThickness="0">
+            <StackPanel Orientation="Horizontal" Spacing="9">
+                <FontIcon Glyph="&#xE724;" FontSize="16"/>
+                <TextBlock Name="ApplyLabel" Text="設定を送信" FontWeight="SemiBold"/>
+            </StackPanel>
+        </Button>
+        <Button Name="Stop" Template="{StaticResource OuchiButtonTemplate}"
+                Background="{StaticResource OuchiDangerFill}" Foreground="{StaticResource OuchiDanger}"
+                Grid.Column="1" BorderThickness="0" Padding="19,0" CornerRadius="11" Height="44">
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <FontIcon Glyph="&#xE7E8;" FontSize="16"/>
+                <TextBlock Text="停止" FontWeight="SemiBold"/>
+            </StackPanel>
+        </Button>
+    </Grid>
+
+    <Grid Name="Extra" ColumnSpacing="8" RowSpacing="8" Visibility="Collapsed"/>
+</StackPanel>

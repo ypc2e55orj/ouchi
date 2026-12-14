@@ -1,0 +1,77 @@
+<Viewbox xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+         Stretch="Uniform" HorizontalAlignment="Center" VerticalAlignment="Bottom">
+    <Canvas Width="500" Height="180">
+        <Ellipse Canvas.Left="32" Canvas.Top="148" Width="436" Height="25" Fill="#33334340"/>
+        <Ellipse Canvas.Left="90" Canvas.Top="151" Width="320" Height="18" Fill="{StaticResource OuchiRug}"/>
+
+        <Rectangle Canvas.Left="189" Canvas.Top="11" Width="171" Height="109" RadiusX="9" RadiusY="9" Fill="{StaticResource OuchiWindow}"/>
+        <Rectangle Canvas.Left="196" Canvas.Top="18" Width="157" Height="95" RadiusX="4" RadiusY="4">
+            <Rectangle.Fill>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Offset="0" Color="#98B3BA"/>
+                    <GradientStop Offset="1" Color="#EFE7D9"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Ellipse Canvas.Left="302" Canvas.Top="29" Width="28" Height="28" Fill="#F3D7A3"/>
+        <Path Fill="#EBF1ED" Data="M206 49 Q207 42 218 42 C222 29 238 31 240 40 Q250 40 255 49 Z M286 59 Q290 53 299 54 C305 44 321 48 322 54 Q330 55 331 59 Z"/>
+        <Path Fill="#A1B8B3" Data="M196 79 Q229 48 263 71 Q283 82 307 72 Q335 59 353 62 V112 H196 Z"/>
+        <Path Fill="#809D96" Data="M196 71 Q239 75 253 81 Q264 88 277 86 Q311 65 353 84 V112 H196 Z"/>
+        <Path Stroke="{StaticResource OuchiWindow}" StrokeThickness="5" Data="M274 15 V105 M195 64 H354"/>
+        <Path Fill="#F4F0E5" Opacity="0.4" Data="M217 18 H237 L196 66 V44 Z M247 18 H254 L196 87 V79 Z"/>
+
+        <Path Fill="{StaticResource OuchiCurtain}" Data="M173 0 H206 L202 65 L213 120 H169 Z M343 0 H376 L381 116 H335 L349 65 Z"/>
+        <Path Stroke="{StaticResource OuchiCurtainFold}" StrokeThickness="4" Data="M188 0 L183 109 M199 0 L195 67 L201 106 M353 0 L357 65 L351 105 M365 0 L371 110"/>
+        <Path Stroke="#647977" StrokeThickness="3" Data="M166 4 H383"/>
+
+        <Rectangle Canvas.Left="87" Canvas.Top="28" Width="49" Height="54" RadiusX="3" RadiusY="3" Fill="{StaticResource OuchiCurtainFold}"/>
+        <Rectangle Canvas.Left="84" Canvas.Top="26" Width="49" Height="54" RadiusX="3" RadiusY="3" Fill="#EDE8DE"/>
+        <Ellipse Canvas.Left="95" Canvas.Top="37" Width="17" Height="17" Fill="#C89567"/>
+        <Path Fill="#A5BBA8" Data="M90 64 Q104 44 123 61 L127 65 V74 H90 Z"/>
+        <Path Fill="#6E9089" Data="M90 69 Q107 72 127 51 V74 H90 Z"/>
+
+        <Path Stroke="#536B69" StrokeThickness="2" Data="M59 0 V37"/>
+        <Ellipse Canvas.Left="48" Canvas.Top="53" Width="22" Height="15" Fill="#FFE6B7"/>
+        <Path Fill="#CC9867" Data="M33 56 Q37 34 59 34 Q81 34 85 56 Z"/>
+        <Path Fill="#E0B183" Data="M33 56 Q37 34 59 34 Q47 36 45 56 Z"/>
+        <Rectangle Canvas.Left="30" Canvas.Top="54" Width="58" Height="5" RadiusX="2.5" RadiusY="2.5" Fill="#AD754D"/>
+
+        <Path Stroke="#594F46" StrokeThickness="5" Data="M148 136 L144 155 M330 136 L334 155"/>
+        <Rectangle Canvas.Left="124" Canvas.Top="87" Width="229" Height="57" RadiusX="16" RadiusY="16" Fill="#466866"/>
+        <Rectangle Canvas.Left="129" Canvas.Top="86" Width="108" Height="51" RadiusX="12" RadiusY="12" Fill="#759995"/>
+        <Rectangle Canvas.Left="239" Canvas.Top="86" Width="109" Height="51" RadiusX="12" RadiusY="12" Fill="#7FA19D"/>
+        <Path Fill="#628580" Data="M130 105 Q138 123 162 123 H315 Q338 123 346 104 V134 H130 Z"/>
+        <Rectangle Canvas.Left="116" Canvas.Top="124" Width="242" Height="23" RadiusX="9" RadiusY="9" Fill="#476B68"/>
+        <Path Fill="#DCB78B" Data="M141 98 Q143 93 150 96 L170 99 Q177 99 176 105 L174 121 Q174 127 165 127 L148 126 Z"/>
+        <Path Fill="#EFE8DA" Data="M171 105 Q169 101 176 100 L194 96 Q200 95 201 101 L205 121 Q207 126 202 127 H179 Z"/>
+        <Path Fill="#D29B74" Data="M299 103 Q297 98 303 97 L323 95 Q330 95 330 100 L328 123 L300 125 Z"/>
+        <Path Stroke="#A87355" StrokeThickness="2" Data="M303 106 L310 100 L318 106 L325 100 M305 116 L312 110 L320 116 L325 110"/>
+        <Rectangle Canvas.Left="136" Canvas.Top="122" Width="101" Height="13" RadiusX="6" RadiusY="6" Fill="#96B6AE"/>
+        <Rectangle Canvas.Left="239" Canvas.Top="122" Width="104" Height="13" RadiusX="6" RadiusY="6" Fill="#96B6AE"/>
+        <Rectangle Canvas.Left="112" Canvas.Top="107" Width="30" Height="40" RadiusX="10" RadiusY="10" Fill="#638783"/>
+        <Rectangle Canvas.Left="333" Canvas.Top="107" Width="30" Height="40" RadiusX="10" RadiusY="10" Fill="#638783"/>
+        <Path Stroke="#87ABA3" StrokeThickness="4" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+              Data="M118 115 Q120 110 124 110 H132 M339 115 Q341 110 345 110 H353"/>
+
+        <Path Stroke="#7C5A43" StrokeThickness="4" Data="M207 141 L201 163 M269 141 L275 163 M235 141 V157"/>
+        <Rectangle Canvas.Left="190" Canvas.Top="136" Width="97" Height="8" RadiusX="4" RadiusY="4" Fill="#A57958"/>
+        <Rectangle Canvas.Left="188" Canvas.Top="132" Width="101" Height="7" RadiusX="3" RadiusY="3" Fill="#CD9E73"/>
+        <Path Fill="#F3F0E6" Data="M208 121 H222 L220 132 H210 Z"/>
+        <Path Stroke="#F3F0E6" StrokeThickness="2" Data="M221 123 Q230 122 225 128 H221"/>
+        <Path Stroke="#516E71" StrokeThickness="3" Data="M248 130 H275"/>
+        <Path Stroke="#E2CCAF" StrokeThickness="3" Data="M250 127 H272"/>
+
+        <Path Stroke="#516F59" StrokeThickness="2.8" Data="M410 133 Q415 92 409 55 M410 127 Q411 95 438 78 M409 133 Q409 102 389 95 M412 116 Q427 101 445 107"/>
+        <Path Fill="#709478" Data="M411 85 C378 67 391 38 402 41 C421 44 415 76 411 85 M412 104 C407 78 441 52 450 69 C456 82 428 92 412 104"/>
+        <Path Fill="#516F60" Data="M406 116 C381 108 363 94 377 84 C386 78 400 96 406 116 M411 125 C424 97 460 94 459 107 C457 121 429 113 411 125"/>
+        <Path Fill="#97B28A" Data="M414 92 C403 78 423 39 436 50 C450 64 422 78 414 92 M407 105 C405 84 377 57 372 72 C368 86 393 89 407 105"/>
+        <Path Fill="{StaticResource OuchiPot}" Data="M391 119 H433 L428 148 Q427 155 417 155 H405 Q396 155 395 147 Z"/>
+        <Path Fill="#ACB8AF" Data="M416 155 Q426 150 426 119 H433 L428 149 Q427 155 416 155"/>
+        <Rectangle Canvas.Left="388" Canvas.Top="117" Width="48" Height="7" RadiusX="3" RadiusY="3" Fill="#DCE2D8"/>
+
+        <Path Stroke="#72503E" StrokeThickness="4" Data="M58 126 L53 153 M90 126 L95 153"/>
+        <Rectangle Canvas.Left="47" Canvas.Top="121" Width="54" Height="9" RadiusX="4" RadiusY="4" Fill="#AE805F"/>
+        <Rectangle Canvas.Left="56" Canvas.Top="116" Width="28" Height="5" RadiusX="1" RadiusY="1" Fill="#657E7C"/>
+        <Rectangle Canvas.Left="59" Canvas.Top="112" Width="26" Height="4" RadiusX="1" RadiusY="1" Fill="#F4F0E5"/>
+    </Canvas>
+</Viewbox>

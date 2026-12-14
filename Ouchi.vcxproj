@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A186FF75-B593-42D0-9C11-D6B20D78EC89}</ProjectGuid>
+    <RootNamespace>Ouchi</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <WindowsTargetPlatformMinVersion>10.0.19041.0</WindowsTargetPlatformMinVersion>
+    <EnableNativePackageReferenceSupport>true</EnableNativePackageReferenceSupport>
+    <RestorePackagesPath>$(MSBuildProjectDirectory)\build\packages</RestorePackagesPath>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <WindowsAppSDKDeploymentManagerInitialize>false</WindowsAppSDKDeploymentManagerInitialize>
+    <DisableWindowsAppSDKMLAutoInitialize>true</DisableWindowsAppSDKMLAutoInitialize>
+    <CppWinRTOptimized>true</CppWinRTOptimized>
+    <CppWinRTRootNamespaceAutoMerge>true</CppWinRTRootNamespaceAutoMerge>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <OutDir>$(ProjectDir)bin\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)obj\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(OuchiTests)'=='true'">
+    <TargetName>OuchiTests</TargetName>
+    <Microsoft-GoogleTest-Disable-gtest_main>true</Microsoft-GoogleTest-Disable-gtest_main>
+    <OutDir>$(ProjectDir)bin\Tests\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)obj\Tests\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization Condition="'$(Configuration)'=='Debug'">Disabled</Optimization>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <WarningLevel>Level4</WarningLevel>
+      <DebugInformationFormat>OldStyle</DebugInformationFormat>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/utf-8 /bigobj %(AdditionalOptions)</AdditionalOptions>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <ResourceCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)src\app;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <GenerateDebugInformation Condition="'$(Configuration)'=='Debug'">true</GenerateDebugInformation>
+      <GenerateDebugInformation Condition="'$(Configuration)'=='Release'">false</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalDependencies>windowsapp.lib;winhttp.lib;advapi32.lib;dwmapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>PerMonitorHighDPIAware</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Windows.CppWinRT" Version="3.1.261203.4" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.2" />
+    <PackageReference Include="Microsoft.googletest.v140.windesktop.msvcstl.static.rt-dyn" Version="1.8.1.8"
+                      Condition="'$(OuchiTests)'=='true'" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\app\main.cpp" Condition="'$(OuchiTests)'!='true'" />
+    <ClCompile Include="src\app\credentials.cpp" />
+    <ClInclude Include="src\app\credentials.h" />
+    <ClCompile Include="src\app\window_theme.cpp" />
+    <ClInclude Include="src\app\window_theme.h" />
+    <ClInclude Include="src\app\xaml_app.h" />
+    <ClInclude Include="src\app\resources.h" />
+    <ResourceCompile Include="src\app\resources.rc" />
+    <ClInclude Include="src\remo\api.h" />
+    <ClCompile Include="src\remo\requests.cpp" />
+    <ClCompile Include="src\remo\http.cpp" />
+    <ClCompile Include="src\remo\json.cpp" />
+    <ClInclude Include="src\ui\dashboard.h" />
+    <ClCompile Include="src\ui\dashboard.cpp" />
+    <ClCompile Include="src\ui\theme.cpp" />
+    <ClCompile Include="src\ui\connection.cpp" />
+    <ClCompile Include="src\ui\communication.cpp" />
+    <ClCompile Include="src\ui\appliances.cpp" />
+    <ClCompile Include="src\ui\climate.cpp" />
+    <ClCompile Include="src\ui\controls.cpp" />
+    <ClInclude Include="src\ui\controls.h" />
+    <None Include="src\ui\Button.xaml" />
+    <None Include="src\ui\Dashboard.xaml" />
+    <None Include="src\ui\Connection.xaml" />
+    <None Include="src\ui\Climate.xaml" />
+    <None Include="src\ui\CardHeader.xaml" />
+    <None Include="assets\AppIcon.xaml" />
+    <None Include="assets\Room.xaml" />
+    <Image Include="assets\Ouchi.ico" />
+    <None Include="Tools\BuildIcon.ps1" />
+    <None Include="Tools\build.ps1" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(OuchiTests)'=='true'">
+    <ClCompile Include="tests\remo\aircon_dry.cpp" />
+    <ClCompile Include="tests\remo\aircon_invalid_mode.cpp" />
+    <ClCompile Include="tests\remo\aircon_invalid_temperature.cpp" />
+    <ClCompile Include="tests\remo\aircon_modes.cpp" />
+    <ClCompile Include="tests\remo\aircon_start.cpp" />
+    <ClCompile Include="tests\remo\aircon_stop.cpp" />
+    <ClCompile Include="tests\remo\aircon_warm.cpp" />
+    <ClCompile Include="tests\remo\empty_home.cpp" />
+    <ClCompile Include="tests\remo\invalid_device_list.cpp" />
+    <ClCompile Include="tests\remo\learned_signal.cpp" />
+    <ClCompile Include="tests\remo\light_button.cpp" />
+    <ClCompile Include="tests\remo\missing_readings.cpp" />
+    <ClCompile Include="tests\remo\sensor_zero.cpp" />
+    <ClCompile Include="tests\remo\token_empty.cpp" />
+    <ClCompile Include="tests\remo\token_line_break.cpp" />
+    <ClCompile Include="tests\remo\token_valid.cpp" />
+    <ClCompile Include="tests\remo\tv_power.cpp" />
+    <ClCompile Include="tests\remo\unassigned_appliance.cpp" />
+    <ClCompile Include="tests\support\dashboard_test.cpp" />
+    <ClInclude Include="tests\support\dashboard_test.h" />
+    <ClCompile Include="tests\support\sample_home.cpp" />
+    <ClInclude Include="tests\support\sample_home.h" />
+    <ClCompile Include="tests\test_main.cpp" />
+    <ClCompile Include="tests\ui\climate_heading.cpp" />
+    <ClCompile Include="tests\ui\connection_form.cpp" />
+    <ClCompile Include="tests\ui\dry_temperature.cpp" />
+    <ClCompile Include="tests\ui\empty_dashboard.cpp" />
+    <ClCompile Include="tests\ui\header_icon.cpp" />
+    <ClCompile Include="tests\ui\heating_temperature.cpp" />
+    <ClCompile Include="tests\ui\hidden_cards.cpp" />
+    <ClCompile Include="tests\ui\mode_hover.cpp" />
+    <ClCompile Include="tests\ui\narrow_layout.cpp" />
+    <ClCompile Include="tests\ui\offline_device.cpp" />
+    <ClCompile Include="tests\ui\progress_bar.cpp" />
+    <ClCompile Include="tests\ui\selected_device.cpp" />
+    <ClCompile Include="tests\ui\theme_cards.cpp" />
+    <ClCompile Include="tests\ui\theme_input.cpp" />
+    <ClCompile Include="tests\ui\theme_layout.cpp" />
+    <ClCompile Include="tests\ui\theme_override.cpp" />
+    <ClCompile Include="tests\ui\theme_restore.cpp" />
+    <ClCompile Include="tests\ui\theme_save.cpp" />
+    <ClCompile Include="tests\ui\theme_save_failure.cpp" />
+    <ClCompile Include="tests\ui\theme_system.cpp" />
+    <ClCompile Include="tests\ui\unassigned_card.cpp" />
+    <ClCompile Include="tests\ui\wide_layout.cpp" />
+    <ClCompile Include="tests\ui\window_icon.cpp" />
+  </ItemGroup>
+  <ItemDefinitionGroup Condition="'$(OuchiTests)'=='true'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)tests;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>OUCHI_TEST;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+
+  <!-- 標準のCleanで残るWindows App SDKのDLLと中間ファイルも削除する -->
+  <Target Name="CleanWindowsAppSdkFiles" AfterTargets="Clean">
+    <ItemGroup>
+      <OuchiGeneratedFile Include="$(OutDir)Microsoft.WindowsAppRuntime.Bootstrap.dll" />
+      <OuchiGeneratedFile Include="$(IntDir)$(TargetFileName).recipe" />
+      <OuchiGeneratedFile Include="$(IntDir)embed\embed.resfiles" />
+      <OuchiGeneratedFile Include="$(IntDir)embed\embed.resfiles.intermediate" />
+      <OuchiGeneratedFile Include="$(IntDir)Manifests\app.manifest" />
+      <OuchiGeneratedFile Include="$(IntDir)Manifests\WindowsAppSDK.manifest" />
+    </ItemGroup>
+    <Delete Files="@(OuchiGeneratedFile)" />
+  </Target>
+</Project>

@@ -1,0 +1,11 @@
+{
+    "files.exclude": {
+        "**/obj": true,
+        "build/packages": true
+    },
+    "search.exclude": {
+        "bin": true,
+        "obj": true,
+        "build": true
+    }
+}

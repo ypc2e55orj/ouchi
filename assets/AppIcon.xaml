@@ -1,0 +1,45 @@
+<Viewbox xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Stretch="Uniform">
+    <Canvas Width="256" Height="256">
+        <Rectangle Canvas.Left="8" Canvas.Top="10" Width="240" Height="239"
+                   RadiusX="64" RadiusY="64" Fill="#284744"/>
+        <Rectangle Canvas.Left="8" Canvas.Top="6" Width="240" Height="238" RadiusX="64" RadiusY="64">
+            <Rectangle.Fill>
+                <LinearGradientBrush StartPoint="0.08,0" EndPoint="0.76,1">
+                    <GradientStop Color="#7BA9A1" Offset="0"/>
+                    <GradientStop Color="#52847F" Offset="0.4"/>
+                    <GradientStop Color="#3D6B69" Offset="0.73"/>
+                    <GradientStop Color="#325957" Offset="1"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+
+        <Path Data="M8 95 V70 C8 34 35 6 72 6 H184 C217 6 244 29 247 61 C186 118 118 68 8 143 Z">
+            <Path.Fill>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0.65">
+                    <GradientStop Color="#00FFFFFF" Offset="0.15"/>
+                    <GradientStop Color="#30F1EFE0" Offset="1"/>
+                </LinearGradientBrush>
+            </Path.Fill>
+        </Path>
+        <Rectangle Canvas.Left="9" Canvas.Top="7" Width="238" Height="236" RadiusX="63" RadiusY="63"
+                   StrokeThickness="2" Stroke="#38FFFFFF"/>
+
+        <Path Data="M45 120 L114 60 Q128 48 142 60 L211 120 M66 104 V176 Q66 202 92 202 H164 Q190 202 190 176 V104"
+              Stroke="#38203937" StrokeThickness="21" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"/>
+        <Path Data="M66 99 V171 Q66 197 92 197 H164 Q190 197 190 171 V99"
+              StrokeThickness="20" StrokeLineJoin="Round">
+            <Path.Stroke>
+                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                    <GradientStop Color="#DEEBE7" Offset="0"/>
+                    <GradientStop Color="#FFFFFF" Offset="0.5"/>
+                </LinearGradientBrush>
+            </Path.Stroke>
+        </Path>
+        <Path Data="M45 115 L114 55 Q128 43 142 55 L211 115"
+              Stroke="White" StrokeThickness="21" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+
+        <Path Data="M97 128 Q128 100 159 128" Stroke="White" StrokeThickness="17"
+              StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+        <Ellipse Canvas.Left="114" Canvas.Top="145" Width="28" Height="28" Fill="#E9CC98"/>
+    </Canvas>
+</Viewbox>

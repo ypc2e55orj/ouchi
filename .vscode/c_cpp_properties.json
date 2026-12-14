@@ -1,0 +1,28 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/src",
+                "${workspaceFolder}/tests",
+                "${workspaceFolder}/obj/Debug/Generated Files",
+                "${workspaceFolder}/obj/Tests/Debug/Generated Files",
+                "${workspaceFolder}/build/packages/microsoft.googletest.v140.windesktop.msvcstl.static.rt-dyn/1.8.1.8/build/native/include",
+                "${workspaceFolder}/build/packages/microsoft.windowsappsdk.interactiveexperiences/2.7.2/include",
+                "${workspaceFolder}/build/packages/microsoft.windowsappsdk.winui/2.7.2/include"
+            ],
+            "defines": [
+                "UNICODE",
+                "_UNICODE",
+                "WIN32_LEAN_AND_MEAN",
+                "NOMINMAX",
+                "_DEBUG",
+                "OUCHI_TEST"
+            ],
+            "windowsSdkVersion": "10.0.26100.0",
+            "cppStandard": "c++20",
+            "intelliSenseMode": "windows-msvc-x64"
+        }
+    ],
+    "version": 4
+}
